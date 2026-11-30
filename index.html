@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishikta — Software, Systems &amp; Notes</title>
+  <meta
+    name="description"
+    content="Personal portfolio, selected software projects, experience highlights, and writing by Abhishikta."
+  />
+  <meta property="og:title" content="Abhishikta — Software, Systems &amp; Notes" />
+  <meta
+    property="og:description"
+    content="Personal portfolio, selected software projects, experience highlights, and writing by Abhishikta."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abhishikta.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="brand-home-link" aria-label="Abhishikta Home">
+        Abhishikta<span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav-links"
+        aria-label="Toggle navigation menu"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="primary-nav-links">
+          <li><a class="nav-link is-active" href="#about" id="nav-about">About</a></li>
+          <li><a class="nav-link" href="#projects" id="nav-projects">Projects</a></li>
+          <li><a class="nav-link" href="#experience" id="nav-experience">Experience</a></li>
+          <li><a class="nav-link" href="#notes" id="nav-notes">Notes</a></li>
+          <li><a class="nav-link" href="#contact" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero & About Section -->
+    <section class="hero-section" id="about" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio &amp; Field Notes</p>
+          <h1 class="hero-title" id="hero-heading">
+            Building calm, resilient software <em>on the open web.</em>
+          </h1>
+          <p class="hero-lead">
+            Hello, I&rsquo;m <strong>Abhishikta</strong> — a software builder interested in
+            developer tools, clear interfaces, and thoughtful systems engineering.
+          </p>
+          <p class="hero-bio">
+            This is my quiet corner on the internet to share selected projects, career notes,
+            and essays on craft. Everything here is lightweight, accessible, and written to
+            grow over time.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" id="hero-projects-cta">
+              Explore Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact" id="hero-contact-cta">
+              Get in Touch
+            </a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div>
+              <span class="meta-item-label">Focus</span>
+              <span class="meta-item-value">Web &amp; Systems</span>
+            </div>
+            <div>
+              <span class="meta-item-label">Code</span>
+              <span class="meta-item-value">
+                <a href="https://github.com/abhishikta" target="_blank" rel="noopener noreferrer" id="hero-github-link">
+                  github.com/abhishikta
+                </a>
+              </span>
+            </div>
+            <div>
+              <span class="meta-item-label">Currently</span>
+              <span class="meta-item-value">Open to new ideas</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-figure reveal">
+          <div class="hero-image-wrap">
+            <img
+              src="assets/editorial-desk.jpg"
+              alt="Minimalist warm editorial illustration of an open notebook, fountain pen, and terracotta cup on a sunlit desk"
+              width="1024"
+              height="768"
+              loading="eager"
+            />
+          </div>
+          <figcaption class="hero-figcaption">
+            <span>Notebook &amp; Workspace</span>
+            <span class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              Online on GitHub Pages
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title" id="projects-heading">Featured Projects</h2>
+            <p class="section-subtitle">
+              A curated set of starter projects and experiments. Filter by focus area or view source on GitHub.
+            </p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" id="filter-all">All</button>
+            <button type="button" class="filter-btn" data-filter="web" id="filter-web">Web</button>
+            <button type="button" class="filter-btn" data-filter="tools" id="filter-tools">Tools</button>
+            <button type="button" class="filter-btn" data-filter="systems" id="filter-systems">Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card reveal" data-category="web">
+            <div>
+              <div class="project-top">
+                <span class="project-category">Web</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">Personal Site &amp; Editorial Reader</h3>
+              <p class="project-desc">
+                A zero-dependency static portfolio and long-form reading drawer built with semantic HTML,
+                custom editorial typography, and warm paper design tokens.
+              </p>
+            </div>
+            <div class="project-footer">
+              <ul class="project-tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Vanilla JS</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="text-link"
+                  href="https://github.com/abhishikta/abhishikta.github.io"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="project-link-site"
+                >
+                  Source
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="tools">
+            <div>
+              <div class="project-top">
+                <span class="project-category">Tools</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">CLI Workflow &amp; Dotfiles Starter</h3>
+              <p class="project-desc">
+                Repeatable shell utilities and keyboard-first configuration helpers designed to keep
+                local development environments fast, predictable, and well-documented.
+              </p>
+            </div>
+            <div class="project-footer">
+              <ul class="project-tags">
+                <li>Shell</li>
+                <li>Git</li>
+                <li>Automation</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="text-link"
+                  href="https://github.com/abhishikta"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="project-link-cli"
+                >
+                  GitHub
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="systems">
+            <div>
+              <div class="project-top">
+                <span class="project-category">Systems</span>
+                <span>2025</span>
+              </div>
+              <h3 class="project-title">Lightweight Task Queue Explorer</h3>
+              <p class="project-desc">
+                An experimental worker queue and observability harness exploring clean retry semantics,
+                structured logging, and graceful shutdown patterns.
+              </p>
+            </div>
+            <div class="project-footer">
+              <ul class="project-tags">
+                <li>Python</li>
+                <li>SQLite</li>
+                <li>Concurrency</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="text-link"
+                  href="https://github.com/abhishikta"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="project-link-queue"
+                >
+                  GitHub
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div>
+              <div class="project-top">
+                <span class="project-category">Web</span>
+                <span>2025</span>
+              </div>
+              <h3 class="project-title">Accessible UI Component Notes</h3>
+              <p class="project-desc">
+                A small collection of focus-managed drawers, keyboard-navigable tabs, and print-friendly
+                article layouts built without heavy runtime frameworks.
+              </p>
+            </div>
+            <div class="project-footer">
+              <ul class="project-tags">
+                <li>Accessibility</li>
+                <li>ARIA</li>
+                <li>CSS Grid</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="text-link"
+                  href="https://github.com/abhishikta"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="project-link-ui"
+                >
+                  GitHub
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Resume Highlights Section -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Background</p>
+            <h2 class="section-title" id="experience-heading">Experience &amp; Highlights</h2>
+            <p class="section-subtitle">
+              A structured summary of roles, engineering focus, and milestones. Print-ready via your browser.
+            </p>
+          </div>
+
+          <button type="button" class="btn btn-ghost" id="print-resume-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            Print Resume View
+          </button>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-row reveal">
+            <div class="experience-period">
+              2024 — Present
+              <span class="experience-org">Independent &amp; Open Source</span>
+            </div>
+            <div>
+              <h3 class="experience-role">Software Engineer &amp; Builder</h3>
+              <p class="experience-summary">
+                Designing and shipping web applications, lightweight automation tools, and clear technical documentation.
+              </p>
+              <ul class="experience-highlights">
+                <li>Built fast static and interactive web experiences focused on readability and accessibility.</li>
+                <li>Maintained clean, reproducible project setups and developer tooling workflows.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-row reveal">
+            <div class="experience-period">
+              2022 — 2024
+              <span class="experience-org">Product &amp; Platform Teams</span>
+            </div>
+            <div>
+              <h3 class="experience-role">Application &amp; Systems Developer</h3>
+              <p class="experience-summary">
+                Collaborated across design and backend engineering to deliver reliable user-facing features and APIs.
+              </p>
+              <ul class="experience-highlights">
+                <li>Improved frontend performance and component consistency across shared design systems.</li>
+                <li>Authored architecture notes, automated test suites, and release checklists.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-row reveal">
+            <div class="experience-period">
+              Earlier
+              <span class="experience-org">Foundations &amp; Research</span>
+            </div>
+            <div>
+              <h3 class="experience-role">Computer Science &amp; Early Projects</h3>
+              <p class="experience-summary">
+                Explored algorithms, web fundamentals, and collaborative software engineering through hands-on builds.
+              </p>
+              <ul class="experience-highlights">
+                <li>Developed strong foundations in data structures, networking, and human-centered interface design.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notes / Blog Section -->
+    <section class="section" id="notes" aria-labelledby="notes-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Writing</p>
+            <h2 class="section-title" id="notes-heading">Notes &amp; Short Essays</h2>
+            <p class="section-subtitle">
+              Working notes on engineering, design restraint, and maintaining a personal home on the web.
+            </p>
+          </div>
+        </div>
+
+        <div class="notes-list">
+          <article class="note-card reveal">
+            <div>
+              <div class="note-meta">
+                <span>Nov 2026</span>
+                <span class="note-tag">Web Craft</span>
+              </div>
+              <h3 class="note-title">Why I Keep a Quiet Corner on the Open Web</h3>
+              <p class="note-excerpt">
+                Owning a small, fast static site makes it easier to think in public, archive projects,
+                and experiment without platform noise.
+              </p>
+            </div>
+            <button type="button" class="note-read-btn" data-note-id="quiet-corner" id="read-note-quiet-corner">
+              Read note
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </article>
+
+          <article class="note-card reveal">
+            <div>
+              <div class="note-meta">
+                <span>Oct 2026</span>
+                <span class="note-tag">Design</span>
+              </div>
+              <h3 class="note-title">Notes on Designing Calm Interfaces</h3>
+              <p class="note-excerpt">
+                Good typography, generous whitespace, and honest affordances usually outperform
+                flashy layouts and unnecessary chrome.
+              </p>
+            </div>
+            <button type="button" class="note-read-btn" data-note-id="calm-interfaces" id="read-note-calm-interfaces">
+              Read note
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </article>
+
+          <article class="note-card reveal">
+            <div>
+              <div class="note-meta">
+                <span>Sep 2026</span>
+                <span class="note-tag">Engineering</span>
+              </div>
+              <h3 class="note-title">A Small Checklist Before Shipping</h3>
+              <p class="note-excerpt">
+                Keyboard navigation, meaningful titles, clean error states, and a quick look at
+                mobile layouts catch most rough edges early.
+              </p>
+            </div>
+            <button type="button" class="note-read-btn" data-note-id="shipping-checklist" id="read-note-shipping-checklist">
+              Read note
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Social Links Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-copy">
+            <p class="eyebrow">Say Hello</p>
+            <h2 id="contact-heading">Let&rsquo;s build something thoughtful together.</h2>
+            <p>
+              Whether you want to chat about a project, collaborate on open-source work, or just
+              swap notes, I&rsquo;m always glad to hear from curious people.
+            </p>
+
+            <div class="email-row">
+              <span class="email-display" id="email-address-text">hello@abhishikta.dev</span>
+              <button type="button" class="btn btn-primary" id="copy-email-btn">
+                Copy Email
+              </button>
+              <a class="btn btn-secondary" href="mailto:hello@abhishikta.dev" id="mailto-btn">
+                Open Mail
+              </a>
+              <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite">
+                Copied to clipboard
+              </span>
+            </div>
+          </div>
+
+          <ul class="social-list" aria-label="Social and profile links">
+            <li class="social-item">
+              <a href="https://github.com/abhishikta" target="_blank" rel="noopener noreferrer" id="social-github">
+                <span class="social-name">GitHub</span>
+                <span class="social-handle">@abhishikta</span>
+              </a>
+            </li>
+            <li class="social-item">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" id="social-linkedin">
+                <span class="social-name">LinkedIn</span>
+                <span class="social-handle">Add profile URL</span>
+              </a>
+            </li>
+            <li class="social-item">
+              <a href="#notes" id="social-notes">
+                <span class="social-name">Writing &amp; Notes</span>
+                <span class="social-handle">Read archive</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin: 0;">
+        &copy; <span id="current-year">2026</span> Abhishikta &middot; Hosted on GitHub Pages.
+      </p>
+      <a class="footer-back-top" href="#top" id="back-to-top-link">
+        Back to top
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="19" x2="12" y2="5" />
+          <polyline points="5 12 12 5 19 12" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Interactive Article Reader Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside
+    class="note-drawer"
+    id="note-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-note-title"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <span class="drawer-meta-top" id="drawer-note-meta">Nov 2026 · 3 min read</span>
+      <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close note reader">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <h2 class="drawer-title" id="drawer-note-title">Note Title</h2>
+      <div class="drawer-content" id="drawer-note-content"></div>
+    </div>
+
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-ghost" id="drawer-prev-btn">&larr; Previous</button>
+      <button type="button" class="btn btn-ghost" id="drawer-next-btn">Next &rarr;</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
