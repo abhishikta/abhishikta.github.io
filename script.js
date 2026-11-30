@@ -68,13 +68,32 @@
 
   if (pillarsEl && Array.isArray(data.pillars)) {
     pillarsEl.innerHTML = data.pillars
-      .map(
-        (p) => `
-        <article class="pillar-card">
-          <h2 class="pillar-title">${escapeHtml(p.title)}</h2>
-          <p class="pillar-desc">${escapeHtml(p.description)}</p>
-        </article>`
-      )
+      .map((p, pIdx) => {
+        const pillarLinksHtml =
+          Array.isArray(p.links) && p.links.length > 0
+            ? `<div class="pillar-links">
+                ${p.links
+                  .map(
+                    (lnk, lIdx) => `
+                  <a class="pillar-link" href="${escapeHtml(lnk.url)}" target="_blank" rel="noopener noreferrer" id="pillar-${pIdx}-link-${lIdx}">
+                    <span>${escapeHtml(lnk.label)}</span>
+                    ${ARROW_SVG}
+                  </a>`
+                  )
+                  .join('')}
+              </div>`
+            : '';
+
+        return `
+          <article class="pillar-card">
+            <div>
+              <h2 class="pillar-title">${escapeHtml(p.title)}</h2>
+              <p class="pillar-desc">${escapeHtml(p.description)}</p>
+            </div>
+            ${pillarLinksHtml}
+          </article>
+        `;
+      })
       .join('');
   }
 
@@ -96,6 +115,32 @@
               Array.isArray(role.tags) && role.tags.length > 0
                 ? `<ul class="role-tags">${role.tags.map((t) => `<li class="role-tag">${escapeHtml(t)}</li>`).join('')}</ul>`
                 : '';
+            const relatedLinksHtml =
+              Array.isArray(role.relatedLinks) && role.relatedLinks.length > 0
+                ? `<div class="role-related">
+                    <span class="role-related-label">Featured &amp; Mentioned In:</span>
+                    <div class="role-related-links">
+                      ${role.relatedLinks
+                        .map((lnk, rIdx) => {
+                          const domain = extractDomain(lnk.url);
+                          return `
+                            <a
+                              class="entry-ext-btn role-ext-btn"
+                              href="${escapeHtml(lnk.url)}"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              id="org-${orgIdx}-role-${roleIdx}-link-${rIdx}"
+                            >
+                              <span>${escapeHtml(lnk.label)}</span>
+                              ${domain ? `<span class="entry-ext-domain">${escapeHtml(domain)}</span>` : ''}
+                              ${ARROW_SVG}
+                            </a>
+                          `;
+                        })
+                        .join('')}
+                    </div>
+                  </div>`
+                : '';
 
             return `
               <div class="role-item ${isCurrent ? 'is-current' : ''}">
@@ -105,6 +150,7 @@
                 </div>
                 ${bulletsHtml}
                 ${tagsHtml}
+                ${relatedLinksHtml}
               </div>
             `;
           })
@@ -127,7 +173,7 @@
       .join('');
   }
 
-  // 3. Papers, Talks & Features
+  // 3. Papers, Talks & Mentions
   const entriesList = document.getElementById('entries-list');
   if (entriesList && Array.isArray(data.papersAndTalks)) {
     entriesList.innerHTML = data.papersAndTalks
@@ -135,6 +181,13 @@
         const titleHtml = entry.titleUrl
           ? `<a href="${escapeHtml(entry.titleUrl)}" target="_blank" rel="noopener noreferrer" id="entry-title-${idx}">${escapeHtml(entry.title)}</a>`
           : escapeHtml(entry.title);
+
+        const matchedTopicsHtml =
+          Array.isArray(entry.matchedTopics) && entry.matchedTopics.length > 0
+            ? entry.matchedTopics
+                .map((topic) => `<span class="entry-topic-tag">${escapeHtml(topic)}</span>`)
+                .join('')
+            : '';
 
         const quoteHtml = entry.quote
           ? `<blockquote class="entry-quote">${escapeHtml(entry.quote)}</blockquote>`
@@ -174,7 +227,10 @@
         return `
           <article class="entry-card">
             <div class="entry-top">
-              <span class="entry-badge">${escapeHtml(entry.type)}</span>
+              <div class="entry-badges-row">
+                <span class="entry-badge">${escapeHtml(entry.type)}</span>
+                ${matchedTopicsHtml}
+              </div>
               <span class="entry-year">${escapeHtml(entry.year)}</span>
             </div>
             <h3 class="entry-title">${titleHtml}</h3>

@@ -2,7 +2,7 @@
  * Profile Content — abhishikta.github.io
  *
  * Edit this file to update bio, focus areas, career experience,
- * papers, talks, media features, and education.
+ * papers, talks, industry mentions, and education.
  */
 window.PROFILE_DATA = {
   name: "Abhishikta Pandit",
@@ -29,17 +29,43 @@ window.PROFILE_DATA = {
     {
       title: "CAD & Silicon Infrastructure",
       description:
-        "Architectural strategy across enterprise EDA environments, large-scale compute orchestration, and scalable design-to-production hardware pipelines."
+        "Architectural strategy across enterprise EDA environments, large-scale compute orchestration, and scalable design-to-production hardware pipelines.",
+      links: [
+        {
+          label: "WISH 2026 Speaker Profile",
+          url: "https://www.gsaglobal.org/events/event/2026-wish-conference/#overview"
+        },
+        {
+          label: "GSA WLI Speaker Recognition",
+          url: "https://lnkd.in/p/gM54DJ9z"
+        }
+      ]
     },
     {
       title: "AI-Native Design Flows",
       description:
-        "Deterministic-by-construction agentic AI for static verification (Lint, CDC/RDC, DFT), methodology-grounded waiver review, DV triage, and chip sign-off."
+        "Deterministic-by-construction agentic AI for static verification (Lint, CDC/RDC, DFT), methodology-grounded waiver review, DV triage, and chip sign-off.",
+      links: [
+        {
+          label: "Agents on Rails Abstract (PDF)",
+          url: "https://www.gsaglobal.org/wp-content/uploads/2026/10/AI-in-Hardware-Agents-on-Rails-Deterministic-AI-for-Chip-Sign-Off-v4.pdf"
+        },
+        {
+          label: "Industry Takeaway Mention",
+          url: "https://lnkd.in/p/gc-JGtWb"
+        }
+      ]
     },
     {
       title: "Custom Silicon & HPC Systems",
       description:
-        "End-to-end enablement across custom AR/VR silicon, Programmable Solutions (FPGA / SoC), autonomous driving HPC platforms, and embedded architectures."
+        "End-to-end enablement across custom AR/VR silicon, Programmable Solutions (FPGA / SoC), autonomous driving HPC platforms, and embedded architectures.",
+      links: [
+        {
+          label: "CU Boulder Silicon & AR/VR Feature",
+          url: "https://www.colorado.edu/ecee/2022/05/26/embedded-systems-grad-finds-success-augmented-and-virtual-reality-engineer"
+        }
+      ]
     }
   ],
 
@@ -63,6 +89,28 @@ window.PROFILE_DATA = {
             "Deterministic Agentic AI",
             "Silicon Sign-Off",
             "AR/VR & Custom Silicon"
+          ],
+          relatedLinks: [
+            {
+              label: "Agents on Rails Abstract (PDF)",
+              url: "https://www.gsaglobal.org/wp-content/uploads/2026/10/AI-in-Hardware-Agents-on-Rails-Deterministic-AI-for-Chip-Sign-Off-v4.pdf"
+            },
+            {
+              label: "GSA WLI Technical Speaker Recognition",
+              url: "https://lnkd.in/p/gM54DJ9z"
+            },
+            {
+              label: "Industry Mention: “Agents on Rails”",
+              url: "https://lnkd.in/p/gc-JGtWb"
+            },
+            {
+              label: "WISH 2026 Speaker Announcement",
+              url: "https://lnkd.in/p/gt64bWbH"
+            },
+            {
+              label: "CU Boulder AR/VR Silicon Feature",
+              url: "https://www.colorado.edu/ecee/2022/05/26/embedded-systems-grad-finds-success-augmented-and-virtual-reality-engineer"
+            }
           ]
         }
       ]
@@ -88,7 +136,13 @@ window.PROFILE_DATA = {
             "Engineered high-performance computing (HPC) systems and automated engineering pipelines supporting Autonomous Driving and Programmable Solutions (FPGA / SoC) silicon programs.",
             "Bridged system-level hardware constraints, programmable logic environments, and scalable compute infrastructure for data-intensive validation workloads."
           ],
-          tags: ["High Performance Computing", "Autonomous Driving", "Programmable Solutions (FPGA/SoC)"]
+          tags: ["High Performance Computing", "Autonomous Driving", "Programmable Solutions (FPGA/SoC)"],
+          relatedLinks: [
+            {
+              label: "Featured in CU Boulder Semiconductor Career Profile",
+              url: "https://www.colorado.edu/ecee/2022/05/26/embedded-systems-grad-finds-success-augmented-and-virtual-reality-engineer"
+            }
+          ]
         },
         {
           title: "Software Engineer — Infrastructure & Production Engineering",
@@ -127,7 +181,13 @@ window.PROFILE_DATA = {
             "Supported graduate instruction and laboratory mentorship in Embedded Systems Engineering and Programmable Systems on a Chip (SoC) within the Department of Electrical, Computer & Energy Engineering.",
             "Conducted applied graduate research in hardware-software co-design, real-time embedded architectures, and programmable logic system design."
           ],
-          tags: ["Programmable SoC", "Embedded Systems", "Graduate Teaching & Research"]
+          tags: ["Programmable SoC", "Embedded Systems", "Graduate Teaching & Research"],
+          relatedLinks: [
+            {
+              label: "CU Boulder ECEE Alumni Spotlight",
+              url: "https://www.colorado.edu/ecee/2022/05/26/embedded-systems-grad-finds-success-augmented-and-virtual-reality-engineer"
+            }
+          ]
         }
       ]
     },
@@ -182,6 +242,7 @@ window.PROFILE_DATA = {
     {
       year: "2026",
       type: "Research Paper",
+      matchedTopics: ["AI-Native Design Flows", "Silicon Sign-Off", "Meta"],
       title: "Agents on Rails: Deterministic AI for Chip Sign-Off",
       meta: "Abhishikta Pandit, Aditi Nigam, Nishanthi Vangipurapu, Anusha Vasan, Olivier Sagner · Meta",
       summary:
@@ -202,11 +263,12 @@ window.PROFILE_DATA = {
     {
       year: "Nov 10, 2026",
       type: "Conference Talk",
+      matchedTopics: ["AI in Hardware", "CAD & EDA Infrastructure", "Meta"],
       title: "Agents on Rails: Deterministic AI for Chip Sign-Off",
       titleUrl: "https://www.gsaglobal.org/events/event/2026-wish-conference/#overview",
       meta: "2026 WISH Conference (Women in Semiconductor Hardware) · Global Semiconductor Alliance (GSA) · Santa Clara, CA",
       summary:
-        "Featured Speaker in the Artificial Intelligence (AI) in Hardware track, presenting production methodologies for deploying auditable, reproducible AI agents across Lint, CDC/RDC, DFT, waiver compliance, and DV triage workflows.",
+        "Featured Technical Speaker in the Artificial Intelligence (AI) in Hardware track, presenting production methodologies for deploying auditable, reproducible AI agents across Lint, CDC/RDC, DFT, waiver compliance, and DV triage workflows.",
       links: [
         {
           label: "WISH 2026 Conference Overview & Program",
@@ -217,14 +279,53 @@ window.PROFILE_DATA = {
           url: "https://www.gsaglobal.org/wp-content/uploads/2026/10/AI-in-Hardware-Agents-on-Rails-Deterministic-AI-for-Chip-Sign-Off-v4.pdf"
         },
         {
-          label: "LinkedIn Speaker Announcement",
+          label: "Speaker Announcement Post",
           url: "https://lnkd.in/p/gt64bWbH"
+        }
+      ]
+    },
+    {
+      year: "Nov 2026",
+      type: "Industry Recognition",
+      matchedTopics: ["AI in Hardware", "Semiconductor Leadership", "Meta"],
+      title: "GSA Women’s Leadership Initiative — WISH 2026 Technical Speakers Spotlight",
+      titleUrl: "https://lnkd.in/p/gM54DJ9z",
+      meta: "Global Semiconductor Alliance (GSA) Women’s Leadership Initiative · Official Recognition",
+      summary:
+        "Recognized by the GSA Women’s Leadership Initiative among the featured Technical Speakers in the Artificial Intelligence (AI) in Hardware track for thought leadership shaping next-generation semiconductor and EDA workflows.",
+      links: [
+        {
+          label: "View GSA WLI Recognition Post",
+          url: "https://lnkd.in/p/gM54DJ9z"
+        },
+        {
+          label: "WISH 2026 Conference Page",
+          url: "https://www.gsaglobal.org/events/event/2026-wish-conference/#overview"
+        }
+      ]
+    },
+    {
+      year: "Nov 2026",
+      type: "Industry Mention",
+      matchedTopics: ["Deterministic Agentic AI", "AI-Native Design Flows", "Meta"],
+      title: "Conference Highlight — Building “Agents on Rails” for High-Stakes Engineering Workflows",
+      titleUrl: "https://lnkd.in/p/gc-JGtWb",
+      meta: "Featured Takeaway from WISH 2026 · Namitha Somasundaram (Micron Technology)",
+      summary:
+        "Highlighted among the standout technical takeaways of the GSA WISH 2026 conference alongside industry keynote leaders for introducing practical, hallucination-safe AI architecture in silicon sign-off.",
+      quote:
+        "“Build ‘Agents on Rails’ for high-stakes workflows. To safely deploy AI in rigorous engineering environments, Abhishikta Pandit shared a methodology to wrap non-deterministic models in strict, deterministic architectures. Enforcing structured schemas and guarded writes unlocks AI creativity without risking costly hallucinations or false design passes.”",
+      links: [
+        {
+          label: "View LinkedIn Mention & Recap",
+          url: "https://lnkd.in/p/gc-JGtWb"
         }
       ]
     },
     {
       year: "May 2022",
       type: "Alumni Spotlight",
+      matchedTopics: ["AR/VR Silicon (Meta)", "HPC & Programmable SoC (Intel)", "CU Boulder"],
       title: "Embedded Systems Grad Finds Success as Augmented and Virtual Reality Engineer",
       titleUrl: "https://www.colorado.edu/ecee/2022/05/26/embedded-systems-grad-finds-success-augmented-and-virtual-reality-engineer",
       meta: "University of Colorado Boulder · Department of Electrical, Computer & Energy Engineering",

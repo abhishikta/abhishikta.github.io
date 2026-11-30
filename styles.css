@@ -217,6 +217,10 @@ a {
 }
 
 .pillar-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
   padding: 1.15rem 1.2rem;
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -237,6 +241,35 @@ a {
   font-size: 0.84rem;
   line-height: 1.58;
   color: var(--ink-muted);
+}
+
+.pillar-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--border);
+}
+
+.pillar-link {
+  display: inline;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--accent);
+  width: fit-content;
+  transition: color 0.15s ease;
+}
+
+.pillar-link svg {
+  display: inline-block;
+  vertical-align: -1px;
+  margin-left: 0.18rem;
+}
+
+.pillar-link:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ==========================================================================
@@ -397,6 +430,34 @@ a {
   border-radius: 4px;
 }
 
+.role-related {
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--border);
+}
+
+.role-related-label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.role-related-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.role-ext-btn {
+  font-size: 0.78rem;
+  padding: 0.26rem 0.6rem;
+}
+
 /* ==========================================================================
    Papers, Talks & Media Features
    ========================================================================== */
@@ -423,6 +484,13 @@ a {
   margin-bottom: 0.55rem;
 }
 
+.entry-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
 .entry-badge {
   display: inline-block;
   padding: 0.16rem 0.55rem;
@@ -432,6 +500,17 @@ a {
   color: var(--accent);
   background: var(--accent-soft);
   border: 1px solid var(--accent-border);
+  border-radius: 4px;
+}
+
+.entry-topic-tag {
+  display: inline-block;
+  padding: 0.15rem 0.48rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
   border-radius: 4px;
 }
 
