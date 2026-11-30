@@ -1,6 +1,6 @@
 # abhishikta.github.io
 
-Personal bio, career trajectory, published papers, and talks for **Abhishikta Pandit** (Principal Silicon EDA Infrastructure Engineer at Meta).
+Personal bio, career trajectory, published papers, and talks for **Abhishikta Pandit** (Silicon Infrastructure Engineer at Meta).
 
 ## Updating Content
 

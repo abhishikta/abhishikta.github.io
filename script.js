@@ -64,16 +64,18 @@
   if (careerList && Array.isArray(data.career)) {
     careerList.innerHTML = data.career
       .map((org, orgIdx) => {
-        const rolesHtml = (org.roles || [])
+        const roles = org.roles || [];
+        const rolesHtml = roles
           .map((role, roleIdx) => {
             const isCurrent = orgIdx === 0 && roleIdx === 0;
+            const showRolePeriod = !(roles.length === 1 && role.period === org.period);
             return `
               <div class="role-item ${isCurrent ? 'is-current' : ''}">
                 <div class="role-header">
                   <h4 class="role-title">${escapeHtml(role.title)}</h4>
-                  <span class="role-period">${escapeHtml(role.period)}</span>
+                  ${showRolePeriod && role.period ? `<span class="role-period">${escapeHtml(role.period)}</span>` : ''}
                 </div>
-                <p class="role-desc">${escapeHtml(role.description)}</p>
+                ${role.description ? `<p class="role-desc">${escapeHtml(role.description)}</p>` : ''}
               </div>
             `;
           })

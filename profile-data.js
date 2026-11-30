@@ -6,12 +6,12 @@
  */
 window.PROFILE_DATA = {
   name: "Abhishikta Pandit",
-  role: "Principal Silicon EDA Infrastructure Engineer",
+  role: "Silicon Infrastructure Engineer",
   company: "Meta",
-  location: "Santa Clara / Menlo Park, CA",
+  location: "San Francisco Bay Area",
   avatar: "assets/abhishikta-pandit.jpg",
 
-  bio: "Abhishikta Pandit is a Principal Silicon EDA Infrastructure Engineer at Meta, leading architectural strategy across CAD infrastructure, design methodology, and advanced design flow development. Operating where design flows meet large-scale hardware pipelines, she defines how AI-native principles reshape core design and engineering workflows, driving innovation, compute efficiency, and velocity across next-generation silicon development. A champion of AI as a catalyst in engineering, Abhishikta holds a Master’s in Electrical Engineering from the University of Colorado Boulder.",
+  bio: "Abhishikta Pandit is a Silicon Infrastructure Engineer at Meta, leading architectural strategy across CAD infrastructure, design methodology, and advanced design flow development. Operating where design flows meet large-scale hardware pipelines, she defines how AI-native principles reshape core design and engineering workflows, driving innovation, compute efficiency, and velocity across next-generation silicon development. She is a champion of AI as a catalyst in engineering.",
 
   links: [
     {
@@ -31,33 +31,96 @@ window.PROFILE_DATA = {
   career: [
     {
       company: "Meta",
-      location: "Menlo Park, CA",
-      period: "2021 — Present",
+      location: "San Francisco Bay Area",
+      period: "Mar 2022 — Present",
       roles: [
         {
-          title: "Principal Silicon EDA Infrastructure Engineer",
-          period: "Present",
-          description:
-            "Leading architectural strategy across CAD infrastructure, design methodology, and advanced design flow development. Defining AI-native and deterministic agentic workflows across large-scale hardware pipelines to drive innovation, compute efficiency, and velocity across next-generation silicon development."
-        },
-        {
           title: "Silicon Infrastructure Engineer — CAD Solutions & Design Infrastructure",
-          period: "2021 — 2025",
+          period: "Mar 2022 — Present",
           description:
-            "Architected and scaled CAD solutions, automated verification environments, and design infrastructure supporting custom silicon for augmented and virtual reality (AR/VR) platforms."
+            "Leading architectural strategy across CAD infrastructure, design methodology, and advanced design flow development, defining AI-native and deterministic agentic workflows across large-scale custom silicon pipelines."
         }
       ]
     },
     {
       company: "Intel Corporation",
-      location: "San Francisco Bay Area, CA",
-      period: "2015 — 2021",
+      location: "San Francisco Bay Area",
+      period: "Jan 2016 — Mar 2022",
       roles: [
         {
-          title: "Silicon & Embedded Systems Engineer",
-          period: "2015 — 2021",
-          description:
-            "Progressed through multiple engineering roles over six years across Programmable Solutions (FPGA/SoC) and Autonomous Driving groups, building automated engineering processes and end-to-end semiconductor system workflows from conception to production."
+          title: "CAD Infrastructure & Production Engineer",
+          period: "Jul 2019 — Mar 2022",
+          description: ""
+        },
+        {
+          title: "Sr. Systems Engineer — High Performance Computing for Autonomous Driving & Programmable Solutions",
+          period: "Nov 2017 — Jun 2019",
+          description: ""
+        },
+        {
+          title: "Software Engineer — Infrastructure & Production Engineering",
+          period: "Jan 2016 — Oct 2017",
+          description: ""
+        }
+      ]
+    },
+    {
+      company: "Ciena",
+      location: "Denver Metropolitan Area",
+      period: "Jun 2015 — Dec 2015",
+      roles: [
+        {
+          title: "Associate Systems Engineer",
+          period: "Jun 2015 — Dec 2015",
+          description: ""
+        }
+      ]
+    },
+    {
+      company: "University of Colorado Boulder",
+      location: "Boulder, CO",
+      period: "Aug 2013 — Dec 2015",
+      roles: [
+        {
+          title: "Graduate Research and Teaching Assistant",
+          period: "Aug 2013 — Dec 2015",
+          description: ""
+        }
+      ]
+    },
+    {
+      company: "TDK InvenSense",
+      location: "",
+      period: "Jun 2015",
+      roles: [
+        {
+          title: "Software Intern",
+          period: "Jun 2015",
+          description: ""
+        }
+      ]
+    },
+    {
+      company: "Gloo",
+      location: "Boulder, CO",
+      period: "May 2014 — Sep 2014",
+      roles: [
+        {
+          title: "Software Developer Intern",
+          period: "May 2014 — Sep 2014",
+          description: ""
+        }
+      ]
+    },
+    {
+      company: "Indian Institute of Science (IISc)",
+      location: "Bangalore, India",
+      period: "Aug 2011 — Jul 2013",
+      roles: [
+        {
+          title: "Research Project Assistant",
+          period: "Aug 2011 — Jul 2013",
+          description: ""
         }
       ]
     }
@@ -114,7 +177,7 @@ window.PROFILE_DATA = {
       titleUrl: "https://www.colorado.edu/ecee/2022/05/26/embedded-systems-grad-finds-success-augmented-and-virtual-reality-engineer",
       meta: "University of Colorado Boulder · Department of Electrical, Computer & Energy Engineering",
       summary:
-        "Alumni spotlight on building AR/VR silicon infrastructure at Meta, six years of semiconductor and autonomous driving systems engineering at Intel, and embedded systems graduate studies at CU Boulder.",
+        "Alumni spotlight on building AR/VR silicon infrastructure at Meta, semiconductor and autonomous driving systems engineering at Intel, and embedded systems graduate studies at CU Boulder.",
       links: [
         {
           label: "Read Feature",
