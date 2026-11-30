@@ -3,25 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhishikta — Bio, Career Trajectory, Publications &amp; Talks</title>
+  <title>Abhishikta Pandit — Principal Silicon EDA Infrastructure Engineer</title>
   <meta
     name="description"
-    content="Professional bio, career growth timeline, published research papers, technical writings, and invited talks by Abhishikta."
+    content="Abhishikta Pandit is a Principal Silicon EDA Infrastructure Engineer at Meta, leading architectural strategy across CAD infrastructure, design methodology, and AI-native silicon design flows."
   />
-  <meta property="og:title" content="Abhishikta — Bio, Career Trajectory, Publications &amp; Talks" />
+  <meta property="og:title" content="Abhishikta Pandit — Principal Silicon EDA Infrastructure Engineer" />
   <meta
     property="og:description"
-    content="Professional bio, career growth timeline, published research papers, technical writings, and invited talks by Abhishikta."
+    content="Principal Silicon EDA Infrastructure Engineer at Meta. Bio, career progression, published papers, and talks."
   />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://abhishikta.github.io/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
-  <!-- Crisp Sans & Monospace Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
@@ -30,7 +29,16 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Abhishikta",
+    "name": "Abhishikta Pandit",
+    "jobTitle": "Principal Silicon EDA Infrastructure Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Meta"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Colorado Boulder"
+    },
     "url": "https://abhishikta.github.io/",
     "sameAs": [
       "https://github.com/abhishikta"
@@ -39,202 +47,64 @@
   </script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <!-- Top Navigation Header -->
-  <header class="site-header" id="site-header">
+  <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-group" href="#top" id="brand-home-link">
-        <span class="brand-name" id="header-name">Abhishikta</span>
-        <span class="brand-role" id="header-role">Research · Systems · Talks</span>
-      </a>
-
-      <div class="header-right">
-        <nav aria-label="Primary sections">
-          <ul class="nav-list" id="primary-nav-list">
-            <li><a class="nav-link is-active" href="#bio" id="nav-bio">Bio</a></li>
-            <li><a class="nav-link" href="#career" id="nav-career">Career</a></li>
-            <li><a class="nav-link" href="#publications" id="nav-publications">Publications</a></li>
-            <li><a class="nav-link" href="#talks" id="nav-talks">Talks</a></li>
-          </ul>
-        </nav>
-
-        <button type="button" class="cv-btn" id="print-cv-btn" title="Print clean CV view">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <polyline points="6 9 6 2 18 2 18 9" />
-            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
-            <rect x="6" y="14" width="12" height="8" />
-          </svg>
-          Print / CV
-        </button>
-
-        <button
-          type="button"
-          class="mobile-nav-btn"
-          id="mobile-nav-btn"
-          aria-expanded="false"
-          aria-controls="primary-nav-list"
-          aria-label="Toggle navigation menu"
-        >
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="4" y1="7" x2="20" y2="7" />
-            <line x1="4" y1="12" x2="20" y2="12" />
-            <line x1="4" y1="17" x2="20" y2="17" />
-          </svg>
-        </button>
-      </div>
+      <a class="site-brand" href="#top" id="brand-link">Abhishikta Pandit</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#about" id="nav-about">About</a></li>
+          <li><a href="#career" id="nav-career">Career</a></li>
+          <li><a href="#papers-talks" id="nav-papers-talks">Papers &amp; Talks</a></li>
+          <li><a href="#education" id="nav-education">Education</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main id="main-content">
-    <!-- Executive & Academic Bio Section -->
-    <section class="bio-section" id="bio" aria-labelledby="bio-heading">
-      <div class="container bio-grid">
-        <div>
-          <span class="bio-kicker" id="bio-affiliation">Distributed Systems · Applied AI · Technical Leadership</span>
-          <h1 class="bio-name" id="bio-heading">Abhishikta</h1>
-          <p class="bio-headline" id="bio-headline">Researcher, Engineer &amp; Speaker</p>
-
-          <div class="bio-toolbar">
-            <div class="segmented-group" role="group" aria-label="Select bio length or format">
-              <button type="button" class="seg-btn is-active" data-bio-mode="full" id="bio-mode-full">Full Bio</button>
-              <button type="button" class="seg-btn" data-bio-mode="short" id="bio-mode-short">Short Bio</button>
-              <button type="button" class="seg-btn" data-bio-mode="speaker" id="bio-mode-speaker">3rd-Person Speaker Bio</button>
-            </div>
-
-            <button type="button" class="copy-inline-btn" id="copy-bio-btn">
-              Copy Bio
-            </button>
-          </div>
-
-          <div class="bio-paragraphs" id="bio-content" aria-live="polite">
-            <p>
-              I work at the intersection of systems engineering and applied research—designing resilient architectures,
-              translating research prototypes into production-grade platforms, and leading cross-functional technical initiatives.
-            </p>
-          </div>
-
-          <ul class="focus-pills" id="focus-pills-list" aria-label="Core areas of focus"></ul>
-        </div>
-
-        <!-- External Presence & Record Sidebar -->
-        <aside class="profile-sidebar" aria-label="External profiles and index summary">
-          <h2 class="sidebar-heading">Index &amp; External Profiles</h2>
-
-          <div class="stats-strip">
-            <div class="stat-cell">
-              <span class="stat-num" id="stat-roles-count">5</span>
-              <span class="stat-label">Roles &amp; Milestones</span>
-            </div>
-            <div class="stat-cell">
-              <span class="stat-num" id="stat-pubs-count">4</span>
-              <span class="stat-label">Papers &amp; Essays</span>
-            </div>
-            <div class="stat-cell">
-              <span class="stat-num" id="stat-talks-count">3</span>
-              <span class="stat-label">Talks &amp; Panels</span>
-            </div>
-          </div>
-
-          <ul class="external-links-list" id="external-profiles-list"></ul>
-
-          <div class="sidebar-contact-row">
-            <span class="sidebar-email-text" id="sidebar-email">abhishikta@example.com</span>
-            <button type="button" class="copy-inline-btn" id="copy-email-btn">Copy Email</button>
-          </div>
-        </aside>
+  <main>
+    <!-- Bio -->
+    <section class="intro-section" id="about" aria-labelledby="profile-name">
+      <div class="container">
+        <h1 class="profile-name" id="profile-name">Abhishikta Pandit</h1>
+        <p class="profile-title" id="profile-title">
+          <strong>Principal Silicon EDA Infrastructure Engineer</strong> &middot; Meta
+        </p>
+        <p class="profile-bio" id="profile-bio">
+          Abhishikta Pandit is a Principal Silicon EDA Infrastructure Engineer at Meta, leading architectural strategy across CAD infrastructure, design methodology, and advanced design flow development. Operating where design flows meet large-scale hardware pipelines, she defines how AI-native principles reshape core design and engineering workflows, driving innovation, compute efficiency, and velocity across next-generation silicon development. A champion of AI as a catalyst in engineering, Abhishikta holds a Master’s in Electrical Engineering from the University of Colorado Boulder.
+        </p>
+        <ul class="profile-links" id="profile-links"></ul>
       </div>
     </section>
 
-    <!-- Career Growth & Trajectory Section -->
+    <!-- Career Growth -->
     <section class="section" id="career" aria-labelledby="career-heading">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <p class="section-eyebrow">Progression &amp; Scope</p>
-            <h2 class="section-title" id="career-heading">Career Growth Timeline</h2>
-            <p class="section-desc">
-              Role transitions, promotions, and expanding technical scope across research and production engineering.
-            </p>
-          </div>
-        </div>
-
-        <div class="career-timeline" id="career-timeline-list"></div>
+        <h2 class="section-heading" id="career-heading">Career</h2>
+        <div class="career-list" id="career-list"></div>
       </div>
     </section>
 
-    <!-- Publications & External Papers Section -->
-    <section class="section section-alt" id="publications" aria-labelledby="publications-heading">
+    <!-- Papers, Talks & Features -->
+    <section class="section" id="papers-talks" aria-labelledby="papers-heading">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <p class="section-eyebrow">Research &amp; Writing</p>
-            <h2 class="section-title" id="publications-heading">Publications &amp; External Papers</h2>
-            <p class="section-desc">
-              Peer-reviewed papers, preprints, and technical essays hosted on external venues, digital libraries, and repositories.
-            </p>
-          </div>
-
-          <div class="controls-bar">
-            <div class="segmented-group" role="group" aria-label="Filter publications by type">
-              <button type="button" class="seg-btn is-active" data-pub-filter="all" id="pub-filter-all">All</button>
-              <button type="button" class="seg-btn" data-pub-filter="peer-reviewed" id="pub-filter-peer">Peer-Reviewed</button>
-              <button type="button" class="seg-btn" data-pub-filter="preprint" id="pub-filter-preprint">Preprints</button>
-              <button type="button" class="seg-btn" data-pub-filter="article" id="pub-filter-article">Articles</button>
-            </div>
-
-            <div class="search-input-wrap">
-              <label for="pub-search-input" class="skip-link">Search publications</label>
-              <input
-                type="search"
-                class="search-input"
-                id="pub-search-input"
-                placeholder="Filter by title or venue..."
-                autocomplete="off"
-              />
-            </div>
-          </div>
-        </div>
-
-        <div class="pub-list" id="publications-list"></div>
+        <h2 class="section-heading" id="papers-heading">Papers, Talks &amp; Features</h2>
+        <div class="entries-list" id="entries-list"></div>
       </div>
     </section>
 
-    <!-- Invited Talks, Keynotes & Presentations Section -->
-    <section class="section" id="talks" aria-labelledby="talks-heading">
+    <!-- Education -->
+    <section class="section" id="education" aria-labelledby="education-heading">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <p class="section-eyebrow">Speaking &amp; Presentations</p>
-            <h2 class="section-title" id="talks-heading">Talks, Keynotes &amp; Media</h2>
-            <p class="section-desc">
-              Selected conference presentations, invited lectures, slide decks, and recorded discussions across external platforms.
-            </p>
-          </div>
-
-          <div class="controls-bar">
-            <div class="segmented-group" role="group" aria-label="Filter talks by format">
-              <button type="button" class="seg-btn is-active" data-talk-filter="all" id="talk-filter-all">All</button>
-              <button type="button" class="seg-btn" data-talk-filter="invited" id="talk-filter-invited">Invited</button>
-              <button type="button" class="seg-btn" data-talk-filter="conference" id="talk-filter-conference">Conference</button>
-              <button type="button" class="seg-btn" data-talk-filter="panel" id="talk-filter-panel">Panels &amp; Media</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="talks-list" id="talks-list"></div>
+        <h2 class="section-heading" id="education-heading">Education</h2>
+        <div class="education-list" id="education-list"></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong id="footer-name">Abhishikta</strong> &middot; Updated <span id="footer-updated">November 2026</span>
-      </div>
-      <div class="footer-links" id="footer-links">
-        <a href="#top" id="footer-top-link">Back to top &uarr;</a>
-      </div>
+      <span id="footer-copy">&copy; 2026 Abhishikta Pandit</span>
+      <a href="#top" id="back-to-top">Back to top &uarr;</a>
     </div>
   </footer>
 

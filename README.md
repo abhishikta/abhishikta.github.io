@@ -1,19 +1,11 @@
 # abhishikta.github.io
 
-Executive & academic profile showcasing bio, career growth trajectory, external publications/papers, and invited talks.
+Personal bio, career trajectory, published papers, and talks for **Abhishikta Pandit** (Principal Silicon EDA Infrastructure Engineer at Meta).
 
-## Editing Your Bio, Career, Papers & Talks
+## Updating Content
 
-All content lives in a single structured file: **[`profile-data.js`](./profile-data.js)** — no HTML or CSS edits needed.
-
-- **`bios`**: Edit `full`, `short`, and `speaker` (3rd-person conference bio) paragraphs.
-- **`externalProfiles`**: Add links to Google Scholar, ORCID, LinkedIn, GitHub, Semantic Scholar, Substack, etc. Source domains are extracted and badged automatically.
-- **`career`**: Group roles by organization to highlight promotions, scope expansions, and measurable impacts along a connected progression rail.
-- **`publications`**: Add papers, preprints, and external essays with `primaryUrl`, `links` (e.g. IEEE, ACM, arXiv, GitHub), `summary` (expandable abstract), and optional `bibtex`.
-- **`talks`**: Add keynotes, conference talks, and panels with external links to video recordings, slide decks, and event pages.
-
-## Local Preview
-
-```bash
-python3 -m http.server 8080
-```
+Edit **[`profile-data.js`](./profile-data.js)** to add or update:
+- `bio` and external profile `links`
+- `career` roles and progression
+- `papersAndTalks` entries and external links
+- `education`
