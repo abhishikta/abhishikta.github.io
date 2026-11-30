@@ -116,9 +116,25 @@ a {
   padding-bottom: clamp(2.75rem, 6vw, 3.75rem);
 }
 
+.intro-identity {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.profile-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
 .profile-name {
-  margin: 0 0 0.45rem;
-  font-size: clamp(2rem, 4.5vw, 2.6rem);
+  margin: 0 0 0.3rem;
+  font-size: clamp(1.95rem, 4.5vw, 2.5rem);
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.03em;
@@ -126,8 +142,8 @@ a {
 }
 
 .profile-title {
-  margin: 0 0 1.65rem;
-  font-size: 1.05rem;
+  margin: 0;
+  font-size: 1.02rem;
   font-weight: 500;
   color: var(--ink-muted);
 }
@@ -289,7 +305,7 @@ a {
 
 .entry-item {
   display: grid;
-  grid-template-columns: 92px minmax(0, 1fr);
+  grid-template-columns: 112px minmax(0, 1fr);
   gap: 0.4rem 1.5rem;
   align-items: baseline;
 }
@@ -373,6 +389,42 @@ a {
   font-size: 0.74rem;
   font-weight: 400;
   color: var(--ink-muted);
+}
+
+.entry-abstract {
+  margin-top: 0.7rem;
+}
+
+.entry-abstract summary {
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  transition: color 0.15s ease;
+  width: fit-content;
+}
+
+.entry-abstract summary:hover {
+  color: var(--ink);
+}
+
+.entry-abstract-body {
+  margin-top: 0.65rem;
+  padding: 0.9rem 1.05rem;
+  background: var(--bg-subtle);
+  border-left: 2px solid var(--border-strong);
+  border-radius: 0 4px 4px 0;
+  font-size: 0.89rem;
+  line-height: 1.68;
+  color: var(--ink-body);
+}
+
+.entry-abstract-body p {
+  margin: 0 0 0.7rem;
+}
+
+.entry-abstract-body p:last-child {
+  margin-bottom: 0;
 }
 
 /* ==========================================================================

@@ -25,6 +25,7 @@
 
   // Identity & Bio
   const brandEl = document.getElementById('brand-link');
+  const avatarEl = document.getElementById('profile-avatar');
   const nameEl = document.getElementById('profile-name');
   const titleEl = document.getElementById('profile-title');
   const bioEl = document.getElementById('profile-bio');
@@ -32,6 +33,10 @@
   const footerCopy = document.getElementById('footer-copy');
 
   if (brandEl) brandEl.textContent = data.name;
+  if (avatarEl && data.avatar) {
+    avatarEl.src = data.avatar;
+    avatarEl.alt = data.name;
+  }
   if (nameEl) nameEl.textContent = data.name;
   if (titleEl) {
     titleEl.innerHTML = `<strong>${escapeHtml(data.role)}</strong> &middot; ${escapeHtml(data.company)}`;
@@ -120,6 +125,18 @@
           })
           .join('');
 
+        const abstractHtml =
+          Array.isArray(entry.abstractParagraphs) && entry.abstractParagraphs.length > 0
+            ? `
+              <details class="entry-abstract" id="entry-abstract-${idx}">
+                <summary>Read full abstract</summary>
+                <div class="entry-abstract-body">
+                  ${entry.abstractParagraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+                </div>
+              </details>
+            `
+            : '';
+
         return `
           <article class="entry-item">
             <div class="entry-side">
@@ -133,6 +150,7 @@
               <div class="entry-links">
                 ${linksHtml}
               </div>
+              ${abstractHtml}
             </div>
           </article>
         `;
