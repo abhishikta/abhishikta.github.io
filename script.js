@@ -23,13 +23,15 @@
     }
   }
 
-  // Identity & Bio
+  // 1. Identity, Bio & Pillars
   const brandEl = document.getElementById('brand-link');
   const avatarEl = document.getElementById('profile-avatar');
   const nameEl = document.getElementById('profile-name');
   const titleEl = document.getElementById('profile-title');
+  const submetaEl = document.getElementById('profile-submeta');
   const bioEl = document.getElementById('profile-bio');
   const linksEl = document.getElementById('profile-links');
+  const pillarsEl = document.getElementById('pillars-grid');
   const footerCopy = document.getElementById('footer-copy');
 
   if (brandEl) brandEl.textContent = data.name;
@@ -41,6 +43,10 @@
   if (titleEl) {
     titleEl.innerHTML = `<strong>${escapeHtml(data.role)}</strong> &middot; ${escapeHtml(data.company)}`;
   }
+  if (submetaEl) {
+    const parts = [data.subRole, data.location].filter(Boolean).map(escapeHtml);
+    submetaEl.innerHTML = parts.join(' &middot; ');
+  }
   if (bioEl) bioEl.textContent = data.bio;
   if (footerCopy) {
     footerCopy.innerHTML = `&copy; ${new Date().getFullYear()} ${escapeHtml(data.name)}`;
@@ -51,15 +57,28 @@
       .map(
         (lnk, idx) => `
         <li>
-          <a class="ext-inline-link" href="${escapeHtml(lnk.url)}" target="_blank" rel="noopener noreferrer" id="profile-link-${idx}">
-            ${escapeHtml(lnk.label)} ${ARROW_SVG}
+          <a class="ext-pill-link" href="${escapeHtml(lnk.url)}" target="_blank" rel="noopener noreferrer" id="profile-link-${idx}">
+            <span>${escapeHtml(lnk.label)}</span>
+            ${ARROW_SVG}
           </a>
         </li>`
       )
       .join('');
   }
 
-  // Career
+  if (pillarsEl && Array.isArray(data.pillars)) {
+    pillarsEl.innerHTML = data.pillars
+      .map(
+        (p) => `
+        <article class="pillar-card">
+          <h2 class="pillar-title">${escapeHtml(p.title)}</h2>
+          <p class="pillar-desc">${escapeHtml(p.description)}</p>
+        </article>`
+      )
+      .join('');
+  }
+
+  // 2. Experience & Career Trajectory
   const careerList = document.getElementById('career-list');
   if (careerList && Array.isArray(data.career)) {
     careerList.innerHTML = data.career
@@ -68,26 +87,36 @@
         const rolesHtml = roles
           .map((role, roleIdx) => {
             const isCurrent = orgIdx === 0 && roleIdx === 0;
-            const showRolePeriod = !(roles.length === 1 && role.period === org.period);
+            const showRolePeriod = roles.length > 1 && role.period;
+            const bulletsHtml =
+              Array.isArray(role.bullets) && role.bullets.length > 0
+                ? `<ul class="role-bullets">${role.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}</ul>`
+                : '';
+            const tagsHtml =
+              Array.isArray(role.tags) && role.tags.length > 0
+                ? `<ul class="role-tags">${role.tags.map((t) => `<li class="role-tag">${escapeHtml(t)}</li>`).join('')}</ul>`
+                : '';
+
             return `
               <div class="role-item ${isCurrent ? 'is-current' : ''}">
                 <div class="role-header">
                   <h4 class="role-title">${escapeHtml(role.title)}</h4>
-                  ${showRolePeriod && role.period ? `<span class="role-period">${escapeHtml(role.period)}</span>` : ''}
+                  ${showRolePeriod ? `<span class="role-period">${escapeHtml(role.period)}</span>` : ''}
                 </div>
-                ${role.description ? `<p class="role-desc">${escapeHtml(role.description)}</p>` : ''}
+                ${bulletsHtml}
+                ${tagsHtml}
               </div>
             `;
           })
           .join('');
 
+        const metaParts = [org.tenure, org.location].filter(Boolean).map(escapeHtml);
+
         return `
           <article class="company-block">
             <div class="company-header">
               <h3 class="company-name">${escapeHtml(org.company)}</h3>
-              <span class="company-meta">
-                ${escapeHtml(org.period)}${org.location ? ` · ${escapeHtml(org.location)}` : ''}
-              </span>
+              <span class="company-meta">${metaParts.join(' · ')}</span>
             </div>
             <div class="company-roles">
               ${rolesHtml}
@@ -98,7 +127,7 @@
       .join('');
   }
 
-  // Papers, Talks & Features
+  // 3. Papers, Talks & Features
   const entriesList = document.getElementById('entries-list');
   if (entriesList && Array.isArray(data.papersAndTalks)) {
     entriesList.innerHTML = data.papersAndTalks
@@ -107,19 +136,23 @@
           ? `<a href="${escapeHtml(entry.titleUrl)}" target="_blank" rel="noopener noreferrer" id="entry-title-${idx}">${escapeHtml(entry.title)}</a>`
           : escapeHtml(entry.title);
 
+        const quoteHtml = entry.quote
+          ? `<blockquote class="entry-quote">${escapeHtml(entry.quote)}</blockquote>`
+          : '';
+
         const linksHtml = (entry.links || [])
           .map((lnk, lIdx) => {
             const domain = extractDomain(lnk.url);
             return `
               <a
-                class="entry-ext-link"
+                class="entry-ext-btn"
                 href="${escapeHtml(lnk.url)}"
                 target="_blank"
                 rel="noopener noreferrer"
                 id="entry-${idx}-link-${lIdx}"
               >
                 <span>${escapeHtml(lnk.label)}</span>
-                ${domain ? `<span class="entry-ext-domain">(${escapeHtml(domain)})</span>` : ''}
+                ${domain ? `<span class="entry-ext-domain">${escapeHtml(domain)}</span>` : ''}
                 ${ARROW_SVG}
               </a>
             `;
@@ -139,39 +172,37 @@
             : '';
 
         return `
-          <article class="entry-item">
-            <div class="entry-side">
+          <article class="entry-card">
+            <div class="entry-top">
+              <span class="entry-badge">${escapeHtml(entry.type)}</span>
               <span class="entry-year">${escapeHtml(entry.year)}</span>
-              <span class="entry-type">${escapeHtml(entry.type)}</span>
             </div>
-            <div>
-              <h3 class="entry-title">${titleHtml}</h3>
-              <p class="entry-meta">${escapeHtml(entry.meta)}</p>
-              <p class="entry-summary">${escapeHtml(entry.summary)}</p>
-              <div class="entry-links">
-                ${linksHtml}
-              </div>
-              ${abstractHtml}
+            <h3 class="entry-title">${titleHtml}</h3>
+            <p class="entry-meta">${escapeHtml(entry.meta)}</p>
+            <p class="entry-summary">${escapeHtml(entry.summary)}</p>
+            ${quoteHtml}
+            <div class="entry-links">
+              ${linksHtml}
             </div>
+            ${abstractHtml}
           </article>
         `;
       })
       .join('');
   }
 
-  // Education
+  // 4. Education
   const eduList = document.getElementById('education-list');
   if (eduList && Array.isArray(data.education)) {
     eduList.innerHTML = data.education
       .map(
         (edu) => `
-        <div class="edu-row">
-          <div>
-            <h3 class="edu-school">${escapeHtml(edu.institution)}</h3>
-            <p class="edu-degree">${escapeHtml(edu.degree)}</p>
-          </div>
+        <article class="edu-card">
           <span class="edu-period">${escapeHtml(edu.period)}</span>
-        </div>`
+          <h3 class="edu-school">${escapeHtml(edu.institution)}</h3>
+          <p class="edu-degree">${escapeHtml(edu.degree)}</p>
+          ${edu.detail ? `<p class="edu-detail">${escapeHtml(edu.detail)}</p>` : ''}
+        </article>`
       )
       .join('');
   }

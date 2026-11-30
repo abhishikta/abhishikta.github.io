@@ -1,12 +1,13 @@
 /**
  * Profile Content — abhishikta.github.io
  *
- * Edit this file to update your bio, social links, career roles,
- * published papers, talks, and education.
+ * Edit this file to update bio, focus areas, career experience,
+ * papers, talks, media features, and education.
  */
 window.PROFILE_DATA = {
   name: "Abhishikta Pandit",
   role: "Silicon Infrastructure Engineer",
+  subRole: "CAD Solutions & Design Infrastructure",
   company: "Meta",
   location: "San Francisco Bay Area",
   avatar: "assets/abhishikta-pandit.jpg",
@@ -21,106 +22,157 @@ window.PROFILE_DATA = {
     {
       label: "GSA WISH 2026 Speaker",
       url: "https://www.gsaglobal.org/events/event/2026-wish-conference/#overview"
+    }
+  ],
+
+  pillars: [
+    {
+      title: "CAD & Silicon Infrastructure",
+      description:
+        "Architectural strategy across enterprise EDA environments, large-scale compute orchestration, and scalable design-to-production hardware pipelines."
     },
     {
-      label: "GitHub",
-      url: "https://github.com/abhishikta"
+      title: "AI-Native Design Flows",
+      description:
+        "Deterministic-by-construction agentic AI for static verification (Lint, CDC/RDC, DFT), methodology-grounded waiver review, DV triage, and chip sign-off."
+    },
+    {
+      title: "Custom Silicon & HPC Systems",
+      description:
+        "End-to-end enablement across custom AR/VR silicon, Programmable Solutions (FPGA / SoC), autonomous driving HPC platforms, and embedded architectures."
     }
   ],
 
   career: [
     {
       company: "Meta",
+      tenure: "Full-time · Mar 2022 — Present",
       location: "San Francisco Bay Area",
-      period: "Mar 2022 — Present",
       roles: [
         {
           title: "Silicon Infrastructure Engineer — CAD Solutions & Design Infrastructure",
           period: "Mar 2022 — Present",
-          description:
-            "Leading architectural strategy across CAD infrastructure, design methodology, and advanced design flow development, defining AI-native and deterministic agentic workflows across large-scale custom silicon pipelines."
+          bullets: [
+            "Leading architectural strategy across CAD infrastructure, design methodology, and advanced design flow development for custom silicon and AR/VR hardware platforms.",
+            "Defining AI-native, deterministic-by-construction agentic workflows across static verification, regression failure triage, methodology-compliant waiver review, and automated sign-off pipelines.",
+            "Driving compute efficiency, execution reproducibility, and engineering velocity where EDA toolchains intersect large-scale hardware infrastructure."
+          ],
+          tags: [
+            "CAD Infrastructure",
+            "EDA Design Flows",
+            "Deterministic Agentic AI",
+            "Silicon Sign-Off",
+            "AR/VR & Custom Silicon"
+          ]
         }
       ]
     },
     {
       company: "Intel Corporation",
+      tenure: "6 yrs 3 mos · Jan 2016 — Mar 2022",
       location: "San Francisco Bay Area",
-      period: "Jan 2016 — Mar 2022",
       roles: [
         {
           title: "CAD Infrastructure & Production Engineer",
-          period: "Jul 2019 — Mar 2022",
-          description: ""
+          period: "Jul 2019 — Mar 2022 · 2 yrs 9 mos",
+          bullets: [
+            "Architected and scaled CAD infrastructure and automated production engineering flows supporting complex, multi-team silicon development from conception to production.",
+            "Identified and resolved compute and tooling bottlenecks across large-scale semiconductor design and verification workloads to improve turnaround time and reliability."
+          ],
+          tags: ["CAD Infrastructure", "Production Engineering", "EDA Automation", "Compute Optimization"]
         },
         {
           title: "Sr. Systems Engineer — High Performance Computing for Autonomous Driving & Programmable Solutions",
-          period: "Nov 2017 — Jun 2019",
-          description: ""
+          period: "Nov 2017 — Jun 2019 · 1 yr 8 mos",
+          bullets: [
+            "Engineered high-performance computing (HPC) systems and automated engineering pipelines supporting Autonomous Driving and Programmable Solutions (FPGA / SoC) silicon programs.",
+            "Bridged system-level hardware constraints, programmable logic environments, and scalable compute infrastructure for data-intensive validation workloads."
+          ],
+          tags: ["High Performance Computing", "Autonomous Driving", "Programmable Solutions (FPGA/SoC)"]
         },
         {
           title: "Software Engineer — Infrastructure & Production Engineering",
-          period: "Jan 2016 — Oct 2017",
-          description: ""
+          period: "Jan 2016 — Oct 2017 · 1 yr 10 mos",
+          bullets: [
+            "Built foundational infrastructure software, automated release pipelines, and production execution tooling across semiconductor engineering environments."
+          ],
+          tags: ["Infrastructure Software", "Production Automation", "CI & Release Systems"]
         }
       ]
     },
     {
       company: "Ciena",
+      tenure: "Jun 2015 — Dec 2015 · 7 mos",
       location: "Denver Metropolitan Area",
-      period: "Jun 2015 — Dec 2015",
       roles: [
         {
           title: "Associate Systems Engineer",
           period: "Jun 2015 — Dec 2015",
-          description: ""
+          bullets: [
+            "Contributed to high-speed networking and telecommunications systems engineering, platform integration, and automated system verification workflows."
+          ],
+          tags: ["Systems Engineering", "Networking Platforms"]
         }
       ]
     },
     {
       company: "University of Colorado Boulder",
-      location: "Boulder, CO",
-      period: "Aug 2013 — Dec 2015",
+      tenure: "Aug 2013 — Dec 2015 · 2 yrs 5 mos",
+      location: "Boulder, Colorado",
       roles: [
         {
           title: "Graduate Research and Teaching Assistant",
           period: "Aug 2013 — Dec 2015",
-          description: ""
+          bullets: [
+            "Supported graduate instruction and laboratory mentorship in Embedded Systems Engineering and Programmable Systems on a Chip (SoC) within the Department of Electrical, Computer & Energy Engineering.",
+            "Conducted applied graduate research in hardware-software co-design, real-time embedded architectures, and programmable logic system design."
+          ],
+          tags: ["Programmable SoC", "Embedded Systems", "Graduate Teaching & Research"]
         }
       ]
     },
     {
       company: "TDK InvenSense",
-      location: "",
-      period: "Jun 2015",
+      tenure: "Jun 2015",
+      location: "United States",
       roles: [
         {
           title: "Software Intern",
-          period: "Jun 2015",
-          description: ""
+          period: "Jun 2015 · 1 mo",
+          bullets: [
+            "Contributed to embedded sensor software tooling and system validation workflows."
+          ],
+          tags: ["Embedded Software", "Sensor Systems"]
         }
       ]
     },
     {
       company: "Gloo",
-      location: "Boulder, CO",
-      period: "May 2014 — Sep 2014",
+      tenure: "May 2014 — Sep 2014 · 5 mos",
+      location: "Boulder, Colorado",
       roles: [
         {
           title: "Software Developer Intern",
           period: "May 2014 — Sep 2014",
-          description: ""
+          bullets: [
+            "Developed platform software features, backend integrations, and automated testing workflows during graduate summer internship."
+          ],
+          tags: ["Software Development", "Test Automation"]
         }
       ]
     },
     {
       company: "Indian Institute of Science (IISc)",
+      tenure: "Aug 2011 — Jul 2013 · 2 yrs",
       location: "Bangalore, India",
-      period: "Aug 2011 — Jul 2013",
       roles: [
         {
           title: "Research Project Assistant",
           period: "Aug 2011 — Jul 2013",
-          description: ""
+          bullets: [
+            "Conducted two years of foundational engineering research, experimental prototyping, and technical analysis prior to pursuing graduate studies in Embedded Systems in the United States."
+          ],
+          tags: ["Academic Research", "Systems Prototyping"]
         }
       ]
     }
@@ -129,12 +181,12 @@ window.PROFILE_DATA = {
   papersAndTalks: [
     {
       year: "2026",
-      type: "Paper",
+      type: "Research Paper",
       title: "Agents on Rails: Deterministic AI for Chip Sign-Off",
       meta: "Abhishikta Pandit, Aditi Nigam, Nishanthi Vangipurapu, Anusha Vasan, Olivier Sagner · Meta",
       summary:
-        "Presents a family of agentic-AI applications built on determinism by construction: confining the language model to natural-language reasoning while deterministic code owns ground-truth counting, rule classification, report parsing, edit application, and sign-off gating.",
-      abstractLabel: "Read abstract",
+        "Establishes a deterministic-by-construction architecture for agentic AI in silicon sign-off: confining language models to natural-language interpretation and bounded proposals while deterministic flow code owns ground-truth violation counting, rule classification, report parsing, guarded edits, and sign-off gating.",
+      abstractLabel: "Read full abstract",
       abstractParagraphs: [
         "The most time-consuming work in chip design and verification is judgment-heavy language: interpreting multi-tool sign-off logs, triaging regression failures to root cause, adjudicating waiver requests against policy, reasoning about coverage holes. Large language models are well suited to this — yet non-determinism and tendency to hallucinate are disqualifying where results must be reproducible, auditable, and trusted to gate silicon. An agent that returns a different violation count, waiver verdict, or root cause across identical runs undermines the very sign-off it is meant to accelerate.",
         "We present a family of agentic-AI applications built on a principle we call deterministic by construction: the model is confined to natural-language understanding, while deterministic code owns every ground-truth computation — counting, rule classification, log and report parsing, failure grouping, edit application, and rendering. We enforce this boundary with schema-constrained structured output instead of parsing free-form text; model-facing tools each backed by a pure-code sibling that serves as ground truth; a single source of truth for coding rules consumed directly by code, eliminating prompt-versus-code drift; byte-stable reports with stable ordering; and bounded agency. Companion agents observe existing flows without mutating them, degrade gracefully when the model is unavailable, and are measured by an evaluation harness with negative controls that tests reproducibility directly.",
@@ -149,12 +201,12 @@ window.PROFILE_DATA = {
     },
     {
       year: "Nov 10, 2026",
-      type: "Talk",
+      type: "Conference Talk",
       title: "Agents on Rails: Deterministic AI for Chip Sign-Off",
       titleUrl: "https://www.gsaglobal.org/events/event/2026-wish-conference/#overview",
       meta: "2026 WISH Conference (Women in Semiconductor Hardware) · Global Semiconductor Alliance (GSA) · Santa Clara, CA",
       summary:
-        "Featured Tech Speaker in the Artificial Intelligence (AI) in Hardware track (11:10 AM PST), demonstrating bounded agentic AI across static verification (Lint, CDC/RDC, DFT), methodology-grounded waiver review, DV failure triage, and coverage closure.",
+        "Featured Speaker in the Artificial Intelligence (AI) in Hardware track, presenting production methodologies for deploying auditable, reproducible AI agents across Lint, CDC/RDC, DFT, waiver compliance, and DV triage workflows.",
       links: [
         {
           label: "WISH 2026 Conference Overview & Program",
@@ -172,15 +224,17 @@ window.PROFILE_DATA = {
     },
     {
       year: "May 2022",
-      type: "Feature",
+      type: "Alumni Spotlight",
       title: "Embedded Systems Grad Finds Success as Augmented and Virtual Reality Engineer",
       titleUrl: "https://www.colorado.edu/ecee/2022/05/26/embedded-systems-grad-finds-success-augmented-and-virtual-reality-engineer",
       meta: "University of Colorado Boulder · Department of Electrical, Computer & Energy Engineering",
       summary:
-        "Alumni spotlight on building AR/VR silicon infrastructure at Meta, semiconductor and autonomous driving systems engineering at Intel, and embedded systems graduate studies at CU Boulder.",
+        "Feature profile exploring Abhishikta’s engineering journey from Bangalore and CU Boulder’s Embedded Systems program to six years of semiconductor systems engineering at Intel and AR/VR silicon infrastructure at Meta.",
+      quote:
+        "“We live in an exciting time, with many opportunities to change the future technological landscape and be part of its innovation.”",
       links: [
         {
-          label: "Read Feature",
+          label: "Read CU Boulder Feature",
           url: "https://www.colorado.edu/ecee/2022/05/26/embedded-systems-grad-finds-success-augmented-and-virtual-reality-engineer"
         }
       ]
@@ -190,13 +244,15 @@ window.PROFILE_DATA = {
   education: [
     {
       institution: "University of Colorado Boulder",
-      degree: "M.S. in Electrical Engineering (Embedded Systems Engineering)",
-      period: "2013 — 2015"
+      degree: "Master of Science in Electrical Engineering — Embedded Systems Engineering",
+      period: "2013 — 2015",
+      detail: "Focus on System-on-Chip (SoC) architectures, real-time embedded systems, programmable logic, and workload bottleneck optimization."
     },
     {
       institution: "Sir M. Visvesvaraya Institute of Technology, Bangalore",
-      degree: "B.E. in Electrical Engineering",
-      period: "2007 — 2011"
+      degree: "Bachelor of Engineering in Electrical Engineering",
+      period: "2007 — 2011",
+      detail: "Foundations in electrical engineering, digital electronics, and embedded computing."
     }
   ]
 };
