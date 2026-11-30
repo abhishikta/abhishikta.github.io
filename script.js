@@ -101,9 +101,8 @@
   if (entriesList && Array.isArray(data.papersAndTalks)) {
     entriesList.innerHTML = data.papersAndTalks
       .map((entry, idx) => {
-        const primaryUrl = entry.links && entry.links[0] ? entry.links[0].url : '';
-        const titleHtml = primaryUrl
-          ? `<a href="${escapeHtml(primaryUrl)}" target="_blank" rel="noopener noreferrer" id="entry-title-${idx}">${escapeHtml(entry.title)}</a>`
+        const titleHtml = entry.titleUrl
+          ? `<a href="${escapeHtml(entry.titleUrl)}" target="_blank" rel="noopener noreferrer" id="entry-title-${idx}">${escapeHtml(entry.title)}</a>`
           : escapeHtml(entry.title);
 
         const linksHtml = (entry.links || [])
