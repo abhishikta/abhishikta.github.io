@@ -1,23 +1,19 @@
 # abhishikta.github.io
 
-Personal portfolio, project showcase, experience highlights, and notes site built with static HTML, CSS, and JavaScript for GitHub Pages.
+Executive & academic profile showcasing bio, career growth trajectory, external publications/papers, and invited talks.
 
-## Structure
+## Editing Your Bio, Career, Papers & Talks
 
-- `index.html` — Semantic page structure (About, Featured Projects, Experience, Notes, Contact)
-- `styles.css` — Warm editorial light design system, responsive layout, and print resume styles
-- `script.js` — Navigation scroll-spy, project category filtering, clipboard copy, and interactive note reader drawer
-- `assets/editorial-desk.jpg` — Hero illustration
-- `favicon.svg` — Vector monogram icon
-- `.nojekyll` — Serves static files directly without Jekyll processing
+All content lives in a single structured file: **[`profile-data.js`](./profile-data.js)** — no HTML or CSS edits needed.
 
-## Customizing Content
+- **`bios`**: Edit `full`, `short`, and `speaker` (3rd-person conference bio) paragraphs.
+- **`externalProfiles`**: Add links to Google Scholar, ORCID, LinkedIn, GitHub, Semantic Scholar, Substack, etc. Source domains are extracted and badged automatically.
+- **`career`**: Group roles by organization to highlight promotions, scope expansions, and measurable impacts along a connected progression rail.
+- **`publications`**: Add papers, preprints, and external essays with `primaryUrl`, `links` (e.g. IEEE, ACM, arXiv, GitHub), `summary` (expandable abstract), and optional `bibtex`.
+- **`talks`**: Add keynotes, conference talks, and panels with external links to video recordings, slide decks, and event pages.
 
-1. Update your bio, project links, experience entries, email (`hello@abhishikta.dev`), and LinkedIn URL in `index.html`.
-2. Edit or add full note entries in `NOTES_DATA` inside `script.js`.
-3. Preview locally with any static file server (e.g. `python3 -m http.server 8080`).
+## Local Preview
 
-## Publishing to GitHub Pages
-
-GitHub Pages currently serves from the `main` branch (`https://abhishikta.github.io/`).
-When you are ready to publish changes from `dev`, open a pull request from `dev` to `main` or merge `dev` into `main`.
+```bash
+python3 -m http.server 8080
+```
