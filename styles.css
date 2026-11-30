@@ -1113,6 +1113,11 @@ button {
 
 /* Print Styles for Resume / Portfolio Snapshot */
 @media print {
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
   .site-header,
   .hero-actions,
   .hero-figure,
