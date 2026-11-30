@@ -359,8 +359,9 @@ a {
 
 .entry-links {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem 1.15rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.38rem;
 }
 
 .entry-ext-link {

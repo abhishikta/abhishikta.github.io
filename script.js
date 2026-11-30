@@ -129,7 +129,7 @@
           Array.isArray(entry.abstractParagraphs) && entry.abstractParagraphs.length > 0
             ? `
               <details class="entry-abstract" id="entry-abstract-${idx}">
-                <summary>Read full abstract</summary>
+                <summary>${escapeHtml(entry.abstractLabel || 'Read full abstract')}</summary>
                 <div class="entry-abstract-body">
                   ${entry.abstractParagraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
                 </div>
